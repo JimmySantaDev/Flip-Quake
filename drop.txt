@@ -1,0 +1,36 @@
+# Upstream paths left out of the SD card zip (a trailing / drops a folder).
+# The Flip's Ports list keeps only Quake; QuakeSpasm's mod launchers and the
+# free mods they need are left out.
+Quakespasm - Aftershock.sh
+Quakespasm - Arcane Dimensions.sh
+Quakespasm - Dawn of the Machine.sh
+Quakespasm - Dimension of the Machine.sh
+Quakespasm - Dimension of the Past.sh
+Quakespasm - Dissolution of Eternity.sh
+Quakespasm - Insomnia.sh
+Quakespasm - QZone.sh
+Quakespasm - Scourge of Armagon.sh
+quakespasm/ad/
+quakespasm/as/
+quakespasm/ctf/
+quakespasm/dopa/
+quakespasm/hipnotic/
+quakespasm/insomnia/
+quakespasm/mg1/
+quakespasm/mg3/
+quakespasm/qzone/
+quakespasm/rogue/
+quakespasm/ad.jpg
+quakespasm/as.jpg
+quakespasm/dopa.jpg
+quakespasm/hipnotic.jpg
+quakespasm/insomnia.jpg
+quakespasm/mg1.jpg
+quakespasm/mg3.jpg
+quakespasm/qzone.jpg
+quakespasm/rogue.jpg
+quakespasm/quakespasm-for-gl4es_src.7z
+quakespasm/pakexplorer.7z
+# Shareware pak0.pak: left out so unzipping the port over a card that already
+# has the full game can never replace the real pak0.pak.
+quakespasm/id1/pak0.pak
